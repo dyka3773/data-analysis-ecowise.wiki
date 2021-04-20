@@ -8,7 +8,7 @@ Our team is responsible for the Data Analysis of the project ECO-WISE. We are co
 More about us in [this](./About-Us) page
 
 ### Where can I find the documentation of your project
-The documentation for each part of our code can be found on the side bar in the left of your screen but also in the following links:
+The documentation for each part of our code can be found in the side bar on the top right of your screen but also in the following links:
 * [Real-Time](./Real-Time-Analysis-Documentation) Analysis Documentation
 * [Post-Flight]() Analysis Documentation
 
