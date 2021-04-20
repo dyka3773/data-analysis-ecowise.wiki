@@ -3,6 +3,12 @@
 ### Who are we?
 We are a team of three undergraduate students working for one of BEAM’s projects. Our team consists of one Informatics Engineer and two Physicists.
 
+| Full Name          | E-mail             | Specialty            |
+| :----------------: | :----------------: | :------------------: |
+| Hercules Konsoulas | dyka3773@gmail.com | Informatics Engineer |
+| Ioannis Liodis     | ???                | Physicist            |
+| Dimitrios Charamis | ???                | Physicist            |
+
 ### What is BEAM?
 BEAM (Beyond Earth Aristotle Missions) is a student space technology team, based in the Aristotle University of Thessaloniki. The idea of creating the team was conceived in April of 2018 by Aristotle University of Thessaloniki students. Students from various AUTH faculties form the team who are eager to apply their knowledge to new ideas and extend them to both theoretical and practical levels. ΒΕΑΜ, for the second consecutive year, wishing to reach the limits of outer space again, participates in BEXUS | 3031 with the experiment ECO WISE – Ecological COmputations With low-cost Set-up.
 
