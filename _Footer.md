@@ -1,1 +1,1 @@
-_This Project was made for ESA's REXUS/BEXUS Competition_
+_This Project was made for ESA's REXUS/BEXUS Programme_
