@@ -13,6 +13,7 @@ The main scientific aim of this project is to measure the concentration of two t
 ### What are we doing in this project?
 Our team is responsible for the Data Analysis of the project ECO-WISE. We are constructing a program which will be functioning live, during the balloon’s flight and will be analyzing the important data given by the Software Sub-team of ECO-WISE. Part of this program is the live display of some data regarding atmospheric parameters, internal experiment conditions and efficiency of some experiment’s components.
 
-### What are we doing in this project?
-Our team is responsible for the Data Analysis of the project ECO-WISE. We are constructing a program which will be functioning live, during the balloon’s flight and will be analyzing the important data given by the Software Sub-team of ECO-WISE. Part of this program is the live display of some data regarding atmospheric parameters, internal experiment conditions and efficiency of some experiment’s components.
+### More responsibilities and details
+Another important responsibility of our team is analyzing some vital data derived from pre-flight tests and processes. An important test is the “Pump’s flow-rate test”. While the experiment’s pump will be functioning in a Vacuum Chamber, we will have to compare its flow-rate with a theoretical approximate model, constructed by our team’s members.
 
+Some critical processes for the experiment are Sensors Calibration, the Temperature Compensation. By using the facilities of the National Observatory of Athens and the Hellenic Aerospace Industry, project ECO-WISE will be able to calibrate its sensors in terms of all environmental parameters. Our team is responsible for the determination of the parameters concerning the functions used in these processes.
