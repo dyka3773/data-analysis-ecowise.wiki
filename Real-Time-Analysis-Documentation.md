@@ -29,11 +29,12 @@ First of all, this program will be run in another program's GUI so everything yo
 5. Temperature Out - which is declared as `T_out` inside the program
 6. Humidity Out - which is declared as `Hum_in` inside the program
 7. Humidity In - which is declared as `Hum_out` inside the program
-8. Carbon Dioxide Volume 1 - which is declared as `CO2_V1` inside the program
-9. Carbon Dioxide Volume 2 - which is declared as `CO2_V2` inside the program
+8. Carbon Dioxide Output 1 - which is declared as `CO2_V1` inside the program
+9. Carbon Dioxide Output 2 - which is declared as `CO2_V2` inside the program
 10. Ozone WE - which is declared as `O3_WE` inside the program
 11. Ozone AE - which is declared as `O3_AE` inside the program
-12. Flags **???** - which is declare as `flags` inside the program
+12. Altitude - which is declared as `Altitude` inside the program
+13. Binary flags that denote the pump's state - which is declare as `flags` inside the program
 
 ## main.py
 This module contains the `main` function and it's where the program has to be started
@@ -88,7 +89,7 @@ This module contains functions that are more general to the dataset or use the w
 
 ### `flowrate( DataFrame df )`
 #### *Description*
-Calculates the flow rate of the pump at any given timeframe
+Calculates the flow rate of the pump at any given timeframe during one stage of the experiment, based on an approximate theoretical model
 
 #### *Parameters*
 df - A DataFrame object with columns `time`, `P_in`, `P_out`, `T_in` and `T_out`
@@ -100,14 +101,14 @@ A `pd.Series` object where `dtype='float64'` and each row contains the flow rate
 
 ### `centre_of_mass( DataFrame df )`
 #### *Description*
-Calculates the centre of mass ???
+Calculates the altitude of the air sample’s centre of mass, which is useful for the error analysis.
 
 #### *Parameters*
 df - A DataFrame object with every column of the CSV + the ones we made in `main`.
 *`Flowrate` has to be calculated before*
 
 #### *Returns*
-`h_cm` ???
+The vertical component of the center of mass `h_cm`.
 
 <p></br></p>
 
@@ -128,7 +129,7 @@ df - A DataFrame object with columns `time`and `Flowrate`
 
 ### `temp_press_out_plot( DataFrame df )`
 #### *Description*
-Plots a graph with the pressure outside the gondola and altitude as its axes while also the color of each point in the plot changes according to the outside temperature. There are also errorbars showing what the divergence of the measurments can be.
+Plots a graph showing the pressure and temperature variation outside the gondola, over altitude.
 
 #### *Parameters*
 df - A DataFrame object with columns `T_out`, `Altitude` and `P_out`
@@ -140,7 +141,7 @@ df - A DataFrame object with columns `T_out`, `Altitude` and `P_out`
 
 ### `humidity_plot( DataFrame df )`
 #### *Description*
-Plots humidity inside the gondola and humidity outside the gondola as the time passes to project the difference they can have
+Plots humidity inside the sensor box and humidity outside the gondola as the time passes to project the difference they can have
 
 #### *Parameters*
 df - A DataFrame object with columns `Hum_in`, `Hum_out` and `time`
@@ -188,7 +189,7 @@ df - A DataFrame object with columns `Altitude`, `time` and `T_out`
 
 ### `temp_press_in_plot( DataFrame df )`
 #### *Description*
-Plots how the Temperature inside the gondola changes as the Pressure inside and Time change
+Plots how the Temperature and the Pressure inside the sensor box change over time.
 
 #### *Parameters*
 df - A DataFrame object with columns `time`, `T_in` and `P_in`
