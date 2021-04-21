@@ -1,1 +1,1 @@
-_This Project was made for ESA, DLR, SNSA, SSC and ZARM's REXUS/BEXUS Programme_
+_This Project was made for the [REXUS/BEXUS Programme](http://rexusbexus.net/)_
