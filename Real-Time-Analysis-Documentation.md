@@ -24,17 +24,16 @@ First of all, this program will be run in another program's GUI so everything yo
 Τhe program, also, needs a given CSV file with 13 columns containing :
 1. Time - which is declared as `time` inside the program
 2. Pressure In - which is declared as `P_in` inside the program
-3. Pressure In - which is declared as `P_in` inside the program
-4. Pressure Out - which is declared as `P_out` inside the program
-5. Temperature In - which is declared as `T_in` inside the program
-6. Temperature Out - which is declared as `T_out` inside the program
-7. Humidity Out - which is declared as `Hum_in` inside the program
-8. Humidity In - which is declared as `Hum_out` inside the program
-9. Carbon Dioxide Volume 1 - which is declared as `CO2_V1` inside the program
-10. Carbon Dioxide Volume 2 - which is declared as `CO2_V2` inside the program
-11. Ozone WE - which is declared as `O3_WE` inside the program
-12. Ozone AE - which is declared as `O3_AE` inside the program
-13. Flags **???** - which is declare as `flags` inside the program
+3. Pressure Out - which is declared as `P_out` inside the program
+4. Temperature In - which is declared as `T_in` inside the program
+5. Temperature Out - which is declared as `T_out` inside the program
+6. Humidity Out - which is declared as `Hum_in` inside the program
+7. Humidity In - which is declared as `Hum_out` inside the program
+8. Carbon Dioxide Volume 1 - which is declared as `CO2_V1` inside the program
+9. Carbon Dioxide Volume 2 - which is declared as `CO2_V2` inside the program
+10. Ozone WE - which is declared as `O3_WE` inside the program
+11. Ozone AE - which is declared as `O3_AE` inside the program
+12. Flags **???** - which is declare as `flags` inside the program
 
 ## main.py
 This module contains the `main` function and it's where the program has to be started
